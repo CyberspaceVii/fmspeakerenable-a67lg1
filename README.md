@@ -39,4 +39,4 @@ Disable or remove the module and reboot.
 
 ---
 
-CyberspaceVII · https://www.cyberspace7.org
+[cyberspace7.org](https://cyberspace7.org)
